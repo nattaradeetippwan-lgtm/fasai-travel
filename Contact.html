@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>ติดต่อเรา | เที่ยวชลบุรี</title>
+
+
+<style>
+
+/* ================= พื้นฐาน ================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: Arial, "Tahoma", sans-serif;
+
+    background: #eef8ff;
+
+    color: #333;
+}
+
+
+/* ================= เมนู ================= */
+
+nav {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background: #0077b6;
+
+    padding: 18px;
+
+    text-align: center;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+nav h1 {
+
+    color: white;
+
+    margin-bottom: 12px;
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 0 12px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+
+    color: #ffd166;
+}
+
+
+/* ================= หัวเว็บ ================= */
+
+.hero {
+
+    height: 350px;
+
+    background-image:
+
+    linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ),
+
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero-content {
+
+    color: white;
+}
+
+.hero h2 {
+
+    font-size: 55px;
+
+    margin-bottom: 12px;
+
+    text-shadow: 2px 2px 8px #000;
+}
+
+.hero p {
+
+    font-size: 22px;
+
+    text-shadow: 2px 2px 5px #000;
+}
+
+
+/* ================= เนื้อหา ================= */
+
+.container {
+
+    max-width: 1100px;
+
+    margin: 55px auto;
+
+    padding: 0 20px;
+}
+
+.title {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.title h2 {
+
+    color: #0077b6;
+
+    font-size: 34px;
+
+    margin-bottom: 10px;
+}
+
+.title p {
+
+    color: #555;
+}
+
+
+/* ================= ติดต่อ ================= */
+
+.contact-box {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(300px, 1fr));
+
+    gap: 30px;
+}
+
+
+/* ข้อมูลติดต่อ */
+
+.contact-info {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.12);
+}
+
+.contact-info h3 {
+
+    color: #0077b6;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+.contact-item {
+
+    margin-bottom: 20px;
+
+    padding: 15px;
+
+    background: #eef8ff;
+
+    border-radius: 10px;
+}
+
+.contact-item b {
+
+    color: #0077b6;
+}
+
+
+/* ================= ฟอร์ม ================= */
+
+.contact-form {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.12);
+}
+
+.contact-form h3 {
+
+    color: #0077b6;
+
+    font-size: 25px;
+
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-bottom: 18px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-family: Arial, "Tahoma", sans-serif;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+
+    border-color: #0077b6;
+
+    box-shadow:
+    0 0 5px rgba(0,119,182,0.3);
+}
+
+.contact-form textarea {
+
+    height: 150px;
+
+    resize: vertical;
+}
+
+
+/* ================= ปุ่ม ================= */
+
+.button {
+
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background: #0077b6;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+
+    background: #023e8a;
+
+    transform: scale(1.05);
+}
+
+
+/* ================= Footer ================= */
+
+footer {
+
+    background: #023e8a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+    margin-top: 60px;
+}
+
+footer p {
+
+    margin: 7px;
+}
+
+
+/* ================= มือถือ ================= */
+
+@media (max-width: 600px) {
+
+    nav {
+
+        padding: 15px 5px;
+    }
+
+    nav h1 {
+
+        font-size: 22px;
+    }
+
+    nav a {
+
+        margin: 0 4px;
+
+        font-size: 13px;
+    }
+
+    .hero {
+
+        height: 300px;
+    }
+
+    .hero h2 {
+
+        font-size: 40px;
+    }
+
+    .hero p {
+
+        font-size: 18px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= เมนู ================= -->
+
+<nav>
+
+    <h1>
+        🌴 เที่ยวชลบุรี
+    </h1>
+
+    <a href="website Copy.html">หน้าแรก</a>
+  <a href="accommodation.html">แนะนำที่พัก</a>
+  <a href="food.html">อาหาร</a>
+  <a href="travel.html">สถานที่เที่ยว</a>
+  <a href="Contact.html">ติดต่อเรา</a>
+
+
+</nav>
+
+
+<!-- ================= หัวหน้า ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h2>
+            📞 ติดต่อเรา
+        </h2>
+
+        <p>
+            หากมีคำถามหรือข้อเสนอแนะ สามารถติดต่อเราได้
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ข้อมูลติดต่อ ================= -->
+
+<section class="container">
+
+    <div class="title">
+
+        <h2>
+            📩 ช่องทางการติดต่อ
+        </h2>
+
+        <p>
+            สามารถติดต่อผู้จัดทำเว็บไซต์ได้ตามช่องทางด้านล่าง
+        </p>
+
+    </div>
+
+
+    <div class="contact-box">
+
+
+        <!-- ข้อมูล -->
+
+        <div class="contact-info">
+
+            <h3>
+                👨‍💻 ข้อมูลผู้จัดทำ
+            </h3>
+
+
+            <div class="contact-item">
+
+                <b>👤 ชื่อผู้จัดทำ</b>
+
+                <p>
+                    นักศึกษาแผนกเทคโนโลยีสารสนเทศ
+                </p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <b>🏫 สถานศึกษา</b>
+
+                <p>
+                    วิทยาลัยเทคนิคปากช่อง
+                </p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <b>📧 Email</b>
+
+                <p>
+                    example@email.com
+                </p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <b>📱 โทรศัพท์</b>
+
+                <p>
+                    08X-XXX-XXXX
+                </p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <b>📍 ที่อยู่</b>
+
+                <p>
+                    จังหวัดนครราชสีมา ประเทศไทย
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- แบบฟอร์ม -->
+
+        <div class="contact-form">
+
+            <h3>
+                ✉️ ส่งข้อความถึงเรา
+            </h3>
+
+
+            <form
+            onsubmit="sendMessage(event)">
+
+
+                <label>
+                    ชื่อ
+                </label>
+
+                <input
+                type="text"
+                placeholder="กรอกชื่อของคุณ"
+                required>
+
+
+                <label>
+                    อีเมล
+                </label>
+
+                <input
+                type="email"
+                placeholder="กรอกอีเมลของคุณ"
+                required>
+
+
+                <label>
+                    หัวข้อ
+                </label>
+
+                <input
+                type="text"
+                placeholder="กรอกหัวข้อ"
+                required>
+
+
+                <label>
+                    ข้อความ
+                </label>
+
+                <textarea
+                placeholder="พิมพ์ข้อความของคุณ..."
+                required></textarea>
+
+
+                <button
+                type="submit"
+                class="button">
+
+                    📤 ส่งข้อความ
+
+                </button>
+
+
+            </form>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ================= ข้อความ ================= -->
+
+<section class="container">
+
+    <div class="contact-info"
+         style="text-align:center;">
+
+        <h3>
+            🌴 ขอบคุณที่เยี่ยมชมเว็บไซต์
+        </h3>
+
+        <p>
+            เว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำ
+            สถานที่ท่องเที่ยว ที่พัก
+            และข้อมูลการท่องเที่ยวในจังหวัดชลบุรี
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= Footer ================= -->
+
+<footer>
+
+    <p>
+        🌴 Facebook Natradee Tippawan
+    </p>
+
+    <p>
+        IG _f4sai
+    </p>
+
+    <p>
+         เบอร์โทรศัพท์ 0650290291
+    </p>
+
+</footer>
+
+
+<script>
+
+/* ================= ส่งข้อความ ================= */
+
+function sendMessage(event) {
+
+    event.preventDefault();
+
+    alert(
+        "ขอบคุณสำหรับข้อความครับ! 📩\n\n" +
+        "เราได้รับข้อความของคุณเรียบร้อยแล้ว"
+    );
+
+}
+
+</script>
+
+
+</body>
+
+</html>

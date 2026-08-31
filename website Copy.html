@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>เที่ยวชลบุรี | Chonburi Travel</title>
+
+
+<style>
+
+/* ================= พื้นฐาน ================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family:
+    Arial,
+    "Tahoma",
+    sans-serif;
+
+    background: #eef8ff;
+
+    color: #333;
+}
+
+
+/* ================= เมนู ================= */
+
+nav {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background: #0077b6;
+
+    padding: 18px;
+
+    text-align: center;
+
+    box-shadow:
+    0 3px 10px rgba(0,0,0,0.2);
+}
+
+nav h1 {
+
+    color: white;
+
+    margin-bottom: 12px;
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 0 12px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+
+    color: #ffd166;
+}
+
+
+/* ================= หน้าแรก ================= */
+
+.hero {
+
+    height: 500px;
+
+    background-image:
+
+    linear-gradient(
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.35)
+    ),
+
+    url(
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80"
+    );
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero-content {
+
+    color: white;
+
+    animation: fadeIn 2s;
+}
+
+.hero h2 {
+
+    font-size: 60px;
+
+    margin-bottom: 15px;
+
+    text-shadow:
+    2px 2px 8px #000;
+}
+
+.hero p {
+
+    font-size: 24px;
+
+    text-shadow:
+    2px 2px 5px #000;
+}
+
+.hero-button {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 13px 25px;
+
+    background: #00b4d8;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+
+    background: #023e8a;
+
+    transform: scale(1.05);
+}
+
+
+/* ================= ส่วนเนื้อหา ================= */
+
+.container {
+
+    max-width: 1100px;
+
+    margin: 55px auto;
+
+    padding: 0 20px;
+}
+
+.title {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.title h2 {
+
+    color: #0077b6;
+
+    font-size: 34px;
+
+    margin-bottom: 10px;
+}
+
+.title p {
+
+    color: #555;
+}
+
+
+/* ================= การ์ด ================= */
+
+.places {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(260px, 1fr));
+
+    gap: 25px;
+}
+
+.card {
+
+    background: white;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.12);
+
+    transition: 0.4s;
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow:
+    0 12px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+}
+
+.card:hover img {
+
+    transform: scale(1.05);
+}
+
+.card-content {
+
+    padding: 20px;
+}
+
+.card h3 {
+
+    color: #0077b6;
+
+    margin-bottom: 10px;
+
+    font-size: 22px;
+}
+
+.card p {
+
+    line-height: 1.7;
+}
+
+.button {
+
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 10px 18px;
+
+    background: #0077b6;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+
+    background: #023e8a;
+
+    transform: scale(1.05);
+}
+
+
+/* ================= เกี่ยวกับ ================= */
+
+.about {
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.1);
+}
+
+.about h2 {
+
+    color: #0077b6;
+
+    margin-bottom: 20px;
+}
+
+.about p {
+
+    line-height: 2;
+
+    margin-bottom: 10px;
+}
+
+
+/* ================= แกลเลอรี ================= */
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 18px;
+}
+
+.gallery img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    transition: 0.4s;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.15);
+}
+
+.gallery img:hover {
+
+    transform: scale(1.06);
+}
+
+
+/* ================= ติดต่อ ================= */
+
+.contact {
+
+    background:
+    linear-gradient(
+        135deg,
+        #0077b6,
+        #00b4d8
+    );
+
+    color: white;
+
+    padding: 45px;
+
+    border-radius: 20px;
+
+    text-align: center;
+}
+
+.contact h2 {
+
+    margin-bottom: 15px;
+}
+
+.contact p {
+
+    margin: 8px;
+}
+
+
+/* ================= Footer ================= */
+
+footer {
+
+    background: #023e8a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+    margin-top: 60px;
+}
+
+footer p {
+
+    margin: 7px;
+}
+
+
+/* ================= Animation ================= */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+        translateY(30px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+        translateY(0);
+    }
+}
+
+
+/* ================= มือถือ ================= */
+
+@media (max-width: 600px) {
+
+    nav {
+
+        padding: 15px 5px;
+    }
+
+    nav h1 {
+
+        font-size: 22px;
+    }
+
+    nav a {
+
+        margin: 0 4px;
+
+        font-size: 13px;
+    }
+
+    .hero {
+
+        height: 420px;
+    }
+
+    .hero h2 {
+
+        font-size: 40px;
+    }
+
+    .hero p {
+
+        font-size: 18px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================================================= -->
+<!-- เมนู -->
+<!-- ================================================= -->
+
+<nav>
+
+    <h1>
+        🌴 เที่ยวชลบุรี
+    </h1>
+<a href="website Copy.html">หน้าแรก</a>
+  <a href="accommodation.html">แนะนำที่พัก</a>
+  <a href="food.html">อาหาร</a>
+  <a href="travel.html">สถานที่เที่ยว</a>
+  <a href="Contact.html">ติดต่อเรา</a>
+</nav>
+
+
+<!-- ================================================= -->
+<!-- หน้าแรก -->
+<!-- ================================================= -->
+
+<section
+class="hero"
+id="home">
+
+    <div class="hero-content">
+
+        <h2>
+            เที่ยวชลบุรี
+        </h2>
+
+        <p>
+            ทะเลสวย น้ำใส เที่ยวได้ทุกวัน 🌊
+        </p>
+
+        <a
+        class="hero-button"
+        href="#places">
+
+            เริ่มเที่ยวกันเลย
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- สถานที่ท่องเที่ยว -->
+<!-- ================================================= -->
+
+<section
+class="container"
+id="places">
+
+    <div class="title">
+
+        <h2>
+            🏝️ สถานที่ท่องเที่ยว
+        </h2>
+
+        <p>
+            สถานที่ท่องเที่ยวยอดนิยมในจังหวัดชลบุรี
+        </p>
+
+    </div>
+
+
+    <div class="places">
+
+
+        <!-- เกาะล้าน -->
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=900&q=80"
+            alt="เกาะล้าน">
+
+            <div class="card-content">
+
+                <h3>
+                    🏝️ เกาะล้าน
+                </h3>
+
+                <p>
+                    เกาะยอดนิยมใกล้พัทยา
+                    มีชายหาดสวย น้ำทะเลใส
+                    เหมาะสำหรับพักผ่อนและเล่นน้ำ
+                </p>
+
+                <a
+                class="button"
+                href="https://www.google.com/maps/search/?api=1&query=เกาะล้าน"
+                target="_blank">
+
+                    📍 ดูแผนที่
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- บางแสน -->
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+            alt="หาดบางแสน">
+
+            <div class="card-content">
+
+                <h3>
+                    🌊 หาดบางแสน
+                </h3>
+
+                <p>
+                    ชายหาดยอดนิยมของชลบุรี
+                    เหมาะสำหรับเดินเล่น
+                    ชมพระอาทิตย์ตก
+                    และรับประทานอาหาร
+                </p>
+
+                <a
+                class="button"
+                href="https://www.google.com/maps/search/?api=1&query=หาดบางแสน"
+                target="_blank">
+
+                    📍 ดูแผนที่
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- พัทยา -->
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=80"
+            alt="พัทยา">
+
+            <div class="card-content">
+
+                <h3>
+                    🌴 พัทยา
+                </h3>
+
+                <p>
+                    เมืองท่องเที่ยวชื่อดังของชลบุรี
+                    มีชายหาด ร้านอาหาร คาเฟ่
+                    และสถานที่ท่องเที่ยวมากมาย
+                </p>
+
+                <a
+                class="button"
+                href="https://www.google.com/maps/search/?api=1&query=พัทยา"
+                target="_blank">
+
+                    📍 ดูแผนที่
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- วัดญาณสังวราราม -->
+
+        <div class="card">
+
+            <img
+            src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=80"
+            alt="วัดญาณสังวราราม">
+
+            <div class="card-content">
+
+                <h3>
+                    🛕 วัดญาณสังวราราม
+                </h3>
+
+                <p>
+                    สถานที่ท่องเที่ยวเชิงวัฒนธรรม
+                    บรรยากาศสงบ
+                    เหมาะสำหรับเที่ยวชมและพักผ่อน
+                </p>
+
+                <a
+                class="button"
+                href="https://www.google.com/maps/search/?api=1&query=วัดญาณสังวราราม"
+                target="_blank">
+
+                    📍 ดูแผนที่
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- ================================================= -->
+<!-- Footer -->
+<!-- ================================================= -->
+
+<footer>
+
+    <p>
+        🌴 © 2026 เที่ยวชลบุรี
+    </p>
+
+    <p>
+        เว็บไซต์จัดทำเพื่อการศึกษา
+    </p>
+
+    <p>
+        Made with ❤️ by Information Technology Student
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>

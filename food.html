@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ร้านอาหารชลบุรี</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff8f0;
+            color: #333;
+        }
+
+        /* เมนูด้านบน */
+        nav {
+            background: #e85d04;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav h1 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        /* ส่วนหัว */
+        .hero {
+            height: 450px;
+
+            background-image:
+                linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url("https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 22px;
+        }
+
+        /* เนื้อหา */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .title h2 {
+            color: #e85d04;
+            font-size: 32px;
+        }
+
+        .title p {
+            margin-top: 10px;
+        }
+
+        /* การ์ด */
+        .places {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #e85d04;
+            margin-bottom: 10px;
+            font-size: 23px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        /* ราคา */
+        .price {
+            margin-top: 12px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #d00000;
+        }
+
+        /* ปุ่ม */
+        .button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 18px;
+            background: #e85d04;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .button:hover {
+            background: #bb3e03;
+        }
+
+        /* เกี่ยวกับ */
+        .about {
+            background: white;
+            margin-top: 50px;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #e85d04;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            background: #9d3d00;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* มือถือ */
+        @media (max-width: 600px) {
+
+            .hero h2 {
+                font-size: 35px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            nav a {
+                margin: 0 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- เมนู -->
+    <nav>
+
+        <h1>🍽️ ร้านอาหารชลบุรี</h1>
+<a href="website Copy.html">หน้าแรก</a>
+  <a href="accommodation.html">แนะนำที่พัก</a>
+  <a href="food.html">อาหาร</a>
+  <a href="travel.html">สถานที่เที่ยว</a>
+  <a href="Contact.html">ติดต่อเรา</a>
+
+        
+    </nav>
+
+
+    <!-- ส่วนหัว -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h2>ร้านอาหารชลบุรี</h2>
+
+            <p>
+                อาหารอร่อย บรรยากาศดี เที่ยวชลบุรีต้องแวะ 🍜🌊
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ร้านอาหาร -->
+    <section class="container" id="restaurants">
+
+        <div class="title">
+
+            <h2>🍴 แนะนำร้านอาหาร</h2>
+
+            <p>
+                รวมร้านอาหารน่าสนใจในจังหวัดชลบุรี
+            </p>
+
+        </div>
+
+
+        <div class="places">
+
+
+            <!-- ร้าน 1 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80"
+                    alt="ร้านอาหารทะเล"
+                >
+
+                <div class="card-content">
+
+                    <h3>🦐 ร้านอาหารทะเลบางแสน</h3>
+
+                    <p>
+                        ร้านอาหารทะเลบรรยากาศดี
+                        มีเมนูกุ้ง ปู ปลา และอาหารทะเลสด ๆ
+                        เหมาะสำหรับครอบครัวและกลุ่มเพื่อน
+                    </p>
+
+                    <div class="price">
+                        ราคาเริ่มต้นประมาณ 150 บาท
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://youtu.be/1ivEigDwaS4?si=w6g9mXyIMe6KGyWO"
+                        target="_blank"
+                    >
+                        📍 Video
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ร้าน 2 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                    alt="ร้านอาหารพัทยา"
+                >
+
+                <div class="card-content">
+
+                    <h3>🍝 ร้านอาหารพัทยา</h3>
+
+                    <p>
+                        ร้านอาหารบรรยากาศสบาย ๆ
+                        มีอาหารไทยและอาหารนานาชาติ
+                        เหมาะสำหรับรับประทานอาหารกับครอบครัว
+                    </p>
+
+                    <div class="price">
+                        ราคาเริ่มต้นประมาณ 120 บาท
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://youtu.be/3hxBY51FJsg?si=eym16o2bWF9nxcyb"
+                        target="_blank"
+                    >
+                       📍 Video
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ร้าน 3 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+                    alt="ร้านอาหารไทย"
+                >
+
+                <div class="card-content">
+
+                    <h3>🍛 ร้านอาหารไทย</h3>
+
+                    <p>
+                        ร้านอาหารไทยรสชาติจัดจ้าน
+                        มีเมนูยอดนิยมมากมาย
+                        เหมาะสำหรับคนที่ชอบอาหารไทย
+                    </p>
+
+                    <div class="price">
+                        ราคาเริ่มต้นประมาณ 80 บาท
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://youtu.be/BPZeFK9AGyI?si=cFh-oufWN39tb_1W"
+                        target="_blank"
+                    >
+                       📍 Video
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ร้าน 4 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80"
+                    alt="คาเฟ่ชลบุรี"
+                >
+
+                <div class="card-content">
+
+                    <h3>☕ คาเฟ่ชลบุรี</h3>
+
+                    <p>
+                        คาเฟ่บรรยากาศสวย เหมาะสำหรับนั่งพัก
+                        ถ่ายรูป ดื่มกาแฟ และรับประทานขนม
+                        เหมาะสำหรับวัยรุ่นและครอบครัว
+                    </p>
+
+                    <div class="price">
+                        ราคาเริ่มต้นประมาณ 60 บาท
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=คาเฟ่ชลบุรี"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ร้าน 5 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80"
+                    alt="ร้านพิซซ่า"
+                >
+
+                <div class="card-content">
+
+                    <h3>🍕 ร้านอาหารสไตล์ตะวันตก</h3>
+
+                    <p>
+                        ร้านอาหารสไตล์ตะวันตก
+                        มีพิซซ่า พาสต้า และเมนูยอดนิยม
+                        เหมาะสำหรับมื้อพิเศษกับเพื่อน ๆ
+                    </p>
+
+                    <div class="price">
+                        ราคาเริ่มต้นประมาณ 150 บาท
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=ร้านอาหารฝรั่งชลบุรี"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ร้าน 6 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80"
+                    alt="ร้านอาหารบรรยากาศดี"
+                >
+
+                <div class="card-content">
+
+                    <h3>🌅 ร้านอาหารวิวทะเล</h3>
+
+                    <p>
+                        ร้านอาหารบรรยากาศดีริมทะเล
+                        เหมาะสำหรับนั่งรับประทานอาหาร
+                        พร้อมชมวิวพระอาทิตย์ตก
+                    </p>
+
+                    <div class="price">
+                        ราคาเริ่มต้นประมาณ 200 บาท
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=ร้านอาหารวิวทะเลชลบุรี"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- เกี่ยวกับ -->
+    <section class="container" id="about">
+
+        <div class="about">
+
+            <h2>🍽️ เกี่ยวกับร้านอาหารชลบุรี</h2>
+
+            <p>
+                จังหวัดชลบุรีมีร้านอาหารหลากหลายรูปแบบ
+                ตั้งแต่ร้านอาหารทะเล ร้านอาหารไทย คาเฟ่
+                ไปจนถึงร้านอาหารนานาชาติและร้านอาหารริมทะเล
+                นักท่องเที่ยวสามารถเลือกร้านอาหารได้ตามความชอบ
+                และงบประมาณ พร้อมเดินทางไปยังร้านต่าง ๆ
+                ได้อย่างสะดวก
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            เบอร์โทรศัพท์ 0650290291
+        </p>
+
+        <p>
+            Facebook Natradee Tippawan
+        </p>
+
+    </footer>
+
+</body>
+</html

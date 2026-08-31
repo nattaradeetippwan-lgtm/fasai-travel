@@ -1,0 +1,504 @@
+
+<!DOCTYPE  html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ที่พักชลบุรี</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f8fc;
+            color: #333;
+        }
+
+        /* เมนูด้านบน */
+        nav {
+            background: #0077b6;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav h1 {
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        /* ส่วนหัว */
+        .hero {
+            height: 450px;
+
+            background-image:
+                linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url("https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1600&q=80");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 22px;
+        }
+
+        /* เนื้อหา */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .title h2 {
+            color: #0077b6;
+            font-size: 32px;
+        }
+
+        .title p {
+            margin-top: 10px;
+        }
+
+        /* การ์ดที่พัก */
+        .places {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #0077b6;
+            margin-bottom: 10px;
+            font-size: 23px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        /* ราคา */
+        .price {
+            margin-top: 12px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #e76f51;
+        }
+
+        /* ปุ่ม */
+        .button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 18px;
+            background: #0077b6;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .button:hover {
+            background: #023e8a;
+        }
+
+        /* เกี่ยวกับ */
+        .about {
+            background: white;
+            margin-top: 50px;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #0077b6;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            background: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* มือถือ */
+        @media (max-width: 600px) {
+
+            .hero h2 {
+                font-size: 35px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            nav a {
+                margin: 0 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- เมนู -->
+    <nav>
+
+        <h1>🏨 ที่พักชลบุรี</h1>
+<a href="website Copy.html">หน้าแรก</a>
+  <a href="accommodation.html">แนะนำที่พัก</a>
+  <a href="food.html">อาหาร</a>
+  <a href="travel.html">สถานที่เที่ยว</a>
+  <a href="Contact.html">ติดต่อเรา</a>
+
+    </nav>
+
+
+    <!-- ส่วนหัว -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h2>ที่พักชลบุรี</h2>
+
+            <p>
+                พักผ่อนสบาย ๆ ใกล้ทะเล บรรยากาศดี 🌊🏨
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- แนะนำที่พัก -->
+    <section class="container" id="hotels">
+
+        <div class="title">
+
+            <h2>🏨 แนะนำที่พัก</h2>
+
+            <p>
+                รวมที่พักน่าสนใจสำหรับการท่องเที่ยวในจังหวัดชลบุรี
+            </p>
+
+        </div>
+
+
+        <div class="places">
+
+
+            <!-- ที่พัก 1 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=900&q=80"
+                    alt="โรงแรมหรู"
+                >
+
+                <div class="card-content">
+
+                    <h3>🌴 โรงแรมริมทะเล</h3>
+
+                    <p>
+                        ที่พักบรรยากาศดีใกล้ทะเล
+                        มีห้องพักสะอาดและพื้นที่สำหรับพักผ่อน
+                        เหมาะสำหรับครอบครัวและกลุ่มเพื่อน
+                    </p>
+
+                    <div class="price">
+                        เริ่มต้น 1,200 บาท/คืน
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=ที่พักริมทะเลชลบุรี"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ที่พัก 2 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=900&q=80"
+                    alt="โรงแรมบางแสน"
+                >
+
+                <div class="card-content">
+
+                    <h3>🏖️ โรงแรมบางแสน</h3>
+
+                    <p>
+                        ที่พักใกล้หาดบางแสน
+                        เดินทางสะดวก ใกล้ร้านอาหาร คาเฟ่
+                        และแหล่งท่องเที่ยว เหมาะสำหรับการพักผ่อน
+                    </p>
+
+                    <div class="price">
+                        เริ่มต้น 900 บาท/คืน
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=โรงแรมบางแสน"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ที่พัก 3 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"
+                    alt="โรงแรมพัทยา"
+                >
+
+                <div class="card-content">
+
+                    <h3>🌊 โรงแรมพัทยา</h3>
+
+                    <p>
+                        ที่พักในเมืองพัทยา
+                        ใกล้ชายหาด ร้านอาหาร คาเฟ่
+                        และสถานที่ท่องเที่ยวชื่อดัง
+                    </p>
+
+                    <div class="price">
+                        เริ่มต้น 1,500 บาท/คืน
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=โรงแรมพัทยา"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ที่พัก 4 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"
+                    alt="ห้องพักวิวทะเล"
+                >
+
+                <div class="card-content">
+
+                    <h3>🌅 ที่พักวิวทะเล</h3>
+
+                    <p>
+                        ห้องพักวิวทะเล บรรยากาศเงียบสงบ
+                        เหมาะสำหรับผู้ที่ต้องการพักผ่อน
+                        และชมวิวพระอาทิตย์ตก
+                    </p>
+
+                    <div class="price">
+                        เริ่มต้น 1,300 บาท/คืน
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=ที่พักวิวทะเลชลบุรี"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ที่พัก 5 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=80"
+                    alt="รีสอร์ตชลบุรี"
+                >
+
+                <div class="card-content">
+
+                    <h3>🌴 รีสอร์ตชลบุรี</h3>
+
+                    <p>
+                        รีสอร์ตบรรยากาศร่มรื่น
+                        มีพื้นที่พักผ่อน เหมาะสำหรับ
+                        การมาพักกับครอบครัว
+                    </p>
+
+                    <div class="price">
+                        เริ่มต้น 1,100 บาท/คืน
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=รีสอร์ตชลบุรี"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ที่พัก 6 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?auto=format&fit=crop&w=900&q=80"
+                    alt="ที่พักใกล้พัทยา"
+                >
+
+                <div class="card-content">
+
+                    <h3>🏝️ ที่พักใกล้พัทยา</h3>
+
+                    <p>
+                        ที่พักเดินทางสะดวก
+                        ใกล้แหล่งท่องเที่ยวและชายหาด
+                        เหมาะสำหรับนักท่องเที่ยวที่ต้องการความสะดวก
+                    </p>
+
+                    <div class="price">
+                        เริ่มต้น 1,000 บาท/คืน
+                    </div>
+
+                    <a
+                        class="button"
+                        href="https://www.google.com/maps/search/?api=1&query=ที่พักใกล้พัทยา"
+                        target="_blank"
+                    >
+                        📍 ดูแผนที่
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- เกี่ยวกับที่พัก -->
+    <section class="container" id="about">
+
+        <div class="about">
+
+            <h2>🏨 เกี่ยวกับที่พักชลบุรี</h2>
+
+            <p>
+                จังหวัดชลบุรีเป็นจังหวัดท่องเที่ยวที่มีที่พักให้เลือก
+                หลากหลายรูปแบบ ทั้งโรงแรม รีสอร์ต ที่พักริมทะเล
+                และที่พักในเมือง เหมาะสำหรับนักท่องเที่ยวทุกกลุ่ม
+                ไม่ว่าจะเดินทางคนเดียว มากับเพื่อน หรือครอบครัว
+                โดยสามารถเลือกที่พักตามงบประมาณและสถานที่ท่องเที่ยว
+                ที่ต้องการเดินทางไปได้
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+             Facebook Natradee Tippawan
+        </p>
+
+        <p>
+            IG _f4sai
+        </p>
+
+    </footer>
+
+</body>
+</html>
+```
+
